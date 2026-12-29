@@ -40,7 +40,7 @@ subprojects {
         implementation("org.seasar.doma:doma-core:${domaVersion}")
         implementation("org.seasar.doma:doma-slf4j:${domaVersion}")
         runtimeOnly("ch.qos.logback:logback-classic:1.6.10")
-        runtimeOnly("com.h2database:h2:2.5.252")
+        runtimeOnly("com.h2database:h2:2.6.260")
         testImplementation(platform("org.junit:junit-bom:6.1.3"))
         testImplementation("org.junit.jupiter:junit-jupiter-api")
         testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine")
